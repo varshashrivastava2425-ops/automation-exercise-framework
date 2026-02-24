@@ -1,0 +1,5 @@
+email,password,name,first_name,last_name
+testuser1@example.com,Password@123,Test User 1,Test,User1
+testuser2@example.com,Password@123,Test User 2,Test,User2
+testuser3@example.com,Password@123,Test User 3,Test,User3
+invalid@example.com,WrongPassword,Invalid User,Invalid,User

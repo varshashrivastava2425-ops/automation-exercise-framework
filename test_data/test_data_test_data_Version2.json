@@ -1,0 +1,33 @@
+{
+  "valid_users": [
+    {
+      "email": "testuser1@example.com",
+      "password": "Password@123",
+      "name": "Test User 1"
+    },
+    {
+      "email": "testuser2@example.com",
+      "password": "Password@123",
+      "name": "Test User 2"
+    }
+  ],
+  "invalid_users": [
+    {
+      "email": "invalid@example.com",
+      "password": "WrongPassword",
+      "name": "Invalid User"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Product 1",
+      "price": 500
+    },
+    {
+      "id": 2,
+      "name": "Product 2",
+      "price": 1200
+    }
+  ]
+}
